@@ -47,11 +47,8 @@ SolidWorks is only required if you want to modify the original CAD model or re-e
 Tested environment:
 
 ```text
-MATLAB: R20XXx
-Simulink: R20XXx
-Simscape: R20XXx
-Simscape Multibody: R20XXx
-```
+MATLAB: R2024b
+
 
 Please replace the version information above according to your own MATLAB environment.
 
